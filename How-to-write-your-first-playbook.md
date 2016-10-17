@@ -67,17 +67,3 @@ Commonly it uses `XPath` description for locating web-elements:
 ![image](https://cloud.githubusercontent.com/assets/8612618/19426889/ec36a31a-9461-11e6-8bbb-83db1200069a.png)
 
 After describing web-page elements you can start using it calling required methods.
-
-## Firefox version
-
-Unfortunately latest versions of Mozilla Firefox does not supported by Selenium tests. 
-
-We have to use Firefox with version 45 for current test. 
-
-It should be fixed in future version.
-
-## Running tests
-
-## Getting results of tests
-
-## Automation 
