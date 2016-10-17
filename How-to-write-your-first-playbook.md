@@ -4,9 +4,9 @@ At that moment we have separate repository for playbooks for SS: https://github.
 This repository contains sources required for executing Serenity tests.
 
 ## Selenium and Serenity
-We are using **Serenity** BDD library in out automated acceptance tests. You can find more details about it [here](http://www.thucydides.info/#/whatisserenity).
+We are using **Serenity** BDD library in our automated acceptance tests. You can find more details about Serenity [here](http://www.thucydides.info/#/whatisserenity).
 
-Serenity use **Selenium** as well-known library for automated web tests. In current state all our tests is web-based, so all of them uses Selenium. 
+Serenity uses well-known **Selenium** as library for automated web tests. In current state all our tests is web-based, so all of them uses Selenium. 
 
 ## Repository structure
 1) Root level of the [repository](https://github.com/subutai-io/playbooks/) contains POM-file and scripts required for running test in different cases:
@@ -19,7 +19,7 @@ Serenity use **Selenium** as well-known library for automated web tests. In curr
 ![image](https://cloud.githubusercontent.com/assets/8612618/19425914/171bf664-945a-11e6-9881-f23a539dfb41.png)
 
 
-3) Directory [src/test/java](https://github.com/subutai-io/playbooks/tree/master/src/test/java/od) contains sources of the tests steps, web-pages and additional classes: 
+3) Directory [src/test/java](https://github.com/subutai-io/playbooks/tree/master/src/test/java/od) contains sources of the test steps, web-pages and additional classes: 
 
 ![image](https://cloud.githubusercontent.com/assets/8612618/19425813/01405ec6-9459-11e6-881b-135b87504cbd.png)
 
@@ -28,19 +28,21 @@ Story files uses human-readable text for describing what is going on during test
 
 Story files contains scenario, one or several. Each scenario should be simple task with well defined steps and results. 
 
-You can find example of such scenario [here](https://github.com/subutai-io/playbooks/tree/master/src/test/resources/stories/general_playbooks)
+You can find example of such scenario [here](https://github.com/subutai-io/playbooks/tree/master/src/test/resources/stories/general_playbooks):
 
 ![image](https://cloud.githubusercontent.com/assets/8612618/19426221/9cce6fec-945c-11e6-99ee-60c113d23111.png)
 
 Story files uses Given/When/Then patterns for implementing steps. 
 
+Except Given/When/Then there is another one action that you can face during test development. {And} pattern, just use action from previous line, to simplify reading.
+
 ### Given/When/Then
 Given/When/Then is commonly used system for describing cases:
-* **Given** - describes a state of the system the should be used as base for future steps.
+* **Given** - describes a state of the system that should be used as base for future steps.
 
 * **When** - describes an action that an user should perform to get required results. 
 
-* **Then** - describes a state of the system that user should observe after previous action to validate results. 
+* **Then** - describes a state of the system that user should observe to validate results after previous action. 
 
 Each Given/When/Then line should have own JBehave implementation written in Java with required classes and methods. 
 
@@ -48,7 +50,7 @@ Current implementation provides us following source files for describing steps:
 
 ![image](https://cloud.githubusercontent.com/assets/8612618/19426553/5a54e148-945f-11e6-8c63-ef0046959160.png)
 
-And it contains ordinary Java code with special notation to bind it Story file line:
+And it contains ordinary Java code with special notation to bind it with Story file line:
 
 ![image](https://cloud.githubusercontent.com/assets/8612618/19426600/a2bb1f10-945f-11e6-977f-7ce164e80ab5.png)
 
