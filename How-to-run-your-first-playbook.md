@@ -55,7 +55,7 @@ Then everything you need just start test with following command: `./run_tests_qa
 
 ![image](https://cloud.githubusercontent.com/assets/8612618/19430090/bad066ae-9474-11e6-996e-607bf3660540.png)
 
-Should be started new Firefox browser instance and test will be executed based on your steps in your Story file. 
+new Firefox browser instance should be started and test will be executed based on your steps in your Story file. 
 After that you will get results as output to console.  
 
 ## Getting results of tests
@@ -72,7 +72,7 @@ And you can get detailed information including timing and screenshots, error if 
  
 ## Automation 
 
-After execution automated test you can get exit code of the test: 
+After execution automated test you can get exit code of the test for future usage: 
 * 0 - if everything finished successfully;
 * non 0 - if you got some error.
 
