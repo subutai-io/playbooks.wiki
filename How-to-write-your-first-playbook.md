@@ -6,7 +6,7 @@ This repository contains sources required for executing Serenity tests.
 ## Selenium and Serenity
 We are using **Serenity** BDD library in our automated acceptance tests. You can find more details about Serenity [here](http://www.thucydides.info/#/whatisserenity).
 
-Serenity uses well-known **Selenium** as library for automated web tests. In current state all our tests is web-based, so all of them uses Selenium. 
+Serenity uses well-known **Selenium** as library for automated web tests. In our current state all tests are web-based, so all of them use Selenium. 
 
 ## Repository structure
 1) Root level of the [repository](https://github.com/subutai-io/playbooks/) contains POM-file and scripts required for running test in different cases:
