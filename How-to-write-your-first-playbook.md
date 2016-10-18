@@ -36,7 +36,7 @@ Story files use Given/When/Then patterns to implement steps.
 
 In addition to Given/When/Then there is one other action you may need during test development. {And} pattern, just use action from previous line, to simplify reading. 
 
-UNCLEAR - please also give a link to perhaps a BDD guide defining these for reference : there has to be something out there for these
+Here is the detailed Serenity BDD guide: http://www.thucydides.info/docs/serenity/. You can use first parts of it to get familiar with BDD. 
 
 ### Given/When/Then
 Given/When/Then is commonly used system for describing cases:
