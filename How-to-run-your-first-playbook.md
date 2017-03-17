@@ -7,7 +7,7 @@ Following packages should be installed:
 sudo add-apt-repository ppa:gijzelaar/opencv2.4
 
 sudo apt-get update
-sudo apt-get install maven xvfb openjdk-8-jdk recordmydesktop wmctrl xdotool build-essentials libopencv2.4-java libcv-dev libtesseract3 
+sudo apt-get install maven xvfb openjdk-8-jdk recordmydesktop wmctrl xdotool build-essential libopencv2.4-java libcv-dev libtesseract3 
 ```
 
 ## Firefox Version
