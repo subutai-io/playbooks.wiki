@@ -1,3 +1,5 @@
+# How To Write Your First Playbook
+
 ## Repository
 At that moment we have separate repository for playbooks for SS: https://github.com/subutai-io/playbooks/
 
