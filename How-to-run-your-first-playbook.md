@@ -79,3 +79,9 @@ After automated tests execute you can get an exit code to indicate whether the t
 Based on the exit code you can build any automated sequence of acceptance tests by combining the list of playbooks and analyzing their results.
 
 Regression tests can use a standard list of tests to approve each new build. Based on test results the automation system can assess whether or not to accept or decline a build. Using this approach any  CI system (i.e. Jenkins) can be used to drive behavioral (functional) testing in an automated fashion.
+
+<!--
+PARENT_PATH: /
+ORIGIN: github
+-->
+
