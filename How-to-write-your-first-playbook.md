@@ -71,3 +71,8 @@ It's common to use `XPath` locators to reference web-elements:
 ![image](https://cloud.githubusercontent.com/assets/8612618/19426889/ec36a31a-9461-11e6-8bbb-83db1200069a.png)
 
 After referencing a web-page element you can start using it with required methods.
+
+<!--
+PARENT_PATH: /
+ORIGIN: github
+-->
