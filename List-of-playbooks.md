@@ -38,3 +38,9 @@
   * Changing user password; `Old`
 
 13) Executing commands over Agent;
+
+<!--
+PARENT_PATH: /Playbooks
+ORIGIN: github
+-->
+
